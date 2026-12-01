@@ -1,5 +1,5 @@
 Sistema de Almoxarifado — Lucas Benvenuti
-Projeto simples desenvolvido para avaliação prática do SENAI. Construído em Python 3, utilizando apenas bibliotecas nativas (sem necessidade de Node.js, frameworks externos ou servidores de banco de dados separados).
+Projeto simples desenvolvido para avaliação prática do SENAI. Construído em Python 3, utilizando apenas bibliotecas nativas.
 
 Como Executar
 Tenha o Python 3 instalado em seu computador.
